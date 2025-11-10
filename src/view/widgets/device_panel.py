@@ -88,7 +88,6 @@ class DevicePanel(QWidget):
         self.connect_btn = ConnectButton()
         self.connect_status_indicator = ConnectStatusIndicator()
 
-
         self.col1_layout.addWidget(self.device_label)
         self.col1_layout.addSpacing(10)
         self.col1_layout.addWidget(self.device_cb)
